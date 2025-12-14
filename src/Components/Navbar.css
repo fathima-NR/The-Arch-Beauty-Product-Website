@@ -1,0 +1,485 @@
+header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0;
+  width: 100%;
+  z-index: 1050; /* keeps navbar above other elements */
+ background-color: #98c5fe !important;
+ 
+  transition: all 0.3s ease;
+}
+
+.navbar1{
+  height: 100px !important;
+  background-color: #98c5fe !important;
+}
+/* Hover effect for nav links */
+.nav-link-hover {
+
+color: #000000 !important;
+
+  transition: all 0.3s ease;
+  padding: 5px 20px;
+  border-radius: 20px;
+}
+
+.nav-link-hover:hover {
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+.dropdown-toggle.nav-link-hover:hover {
+  background-color: #000000 !important;
+  color: white !important;
+  border-radius: 40px;
+}
+
+/* Custom dropdown toggle button */
+.custom-dropdown-toggle {
+  background-color: transparent !important;
+  border: none !important;
+  color: rgb(255, 255, 255) !important;
+  border-radius: 40px;
+}
+
+.custom-dropdown-toggle:focus,
+.custom-dropdown-toggle:active {
+  box-shadow: none !important;
+  background-color: transparent !important;
+  color: white !important;
+  border-color: transparent !important;
+}
+
+/* Dropdown Menu */
+.custom-dropdown-menu {
+  background-color: white !important;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.custom-dropdown-menu .dropdown-item:hover {
+  background-color: #000000 !important;
+  color:#98c5fe !important;
+}
+
+.custom-dropdown-menu .dropdown-item.active {
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+/* ====== TOGGLER BUTTON ====== */
+.custom-toggle {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.custom-toggle .navbar-toggler-icon {
+  background-image: none;
+  width: 26px;
+  height: 3px;
+  background: linear-gradient(135deg, #d4b849, #796204) ;
+  position: relative;
+}
+
+.custom-toggle .navbar-toggler-icon::before,
+.custom-toggle .navbar-toggler-icon::after {
+  content: '';
+  position: absolute;
+  width: 26px;
+  height: 3px;
+  background: linear-gradient(135deg, #d4b849, #796204) ;
+  left: 0;
+}
+
+.custom-toggle .navbar-toggler-icon::before {
+  top: -8px;
+}
+
+.custom-toggle .navbar-toggler-icon::after {
+  top: 8px;
+}
+
+.custom-toggle:focus,
+.custom-toggle:focus-visible,
+.custom-toggle:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* ====== FLOATING BUTTONS (CALL, WHATSAPP & INSTAGRAM) ====== */
+.floating-buttons-container {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1060;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.floating-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.floating-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.call-btn {
+  background-color: #000;
+}
+
+.whatsapp-btn {
+    background: linear-gradient(135deg, #d4b849, #796204) !important ;
+}
+
+
+
+/* Tooltip on hover */
+.floating-btn {
+  position: relative;
+}
+
+.floating-btn::after {
+  content: attr(aria-label);
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: 'Poppins', sans-serif;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.floating-btn:hover::after {
+  opacity: 1;
+}
+
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .navbar .input-group,
+  .navbar .nav {
+    display: none !important;
+  }
+
+  .contact {
+    display: none !important;
+  }
+
+  .navbar-brand img {
+    height: 130px !important;
+    margin-left: -20px;
+    margin-top: -15px !important;
+    
+  }
+
+  .navbar {
+    height: 140px !important;
+   
+  }
+
+  .mobile-nav {
+    display: flex !important;
+    justify-content: space-around;
+      background: linear-gradient(135deg, #d4b849, #796204) !important ;
+    padding: 10px 0;
+   
+  }
+
+  .nav-link {
+    transition: all 0.3s ease;
+    padding: 5px 20px;
+    border-radius: 20px;
+  }
+
+  .nav-link:hover {
+    background-color: #000000 !important;
+    color: white !important;
+  }
+
+  .custom-toggle {
+    margin-left: 159px;
+    margin-top: -20px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .custom-toggle {
+    margin-left: 400px;
+  }
+}
+/* ===== SIMPLIFIED DROPDOWN STYLES ===== */
+
+.custom-fullscreen-dropdown {
+  position: relative;
+}
+
+.nav-link-hover {
+  position: relative;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.dropdowmimg {
+  width: 180px;
+  transition: transform 0.3s ease;
+}
+
+.dropdowmimg:hover {
+  transform: scale(1.1);
+}
+.nav-link-hover:hover {
+  color:#98c5fe !important;
+}
+
+/* Dropdown Container */
+.dropdown-menu-fullscreen {
+  position: absolute;
+  top: 100%;
+  left: -250px;
+  width: 600px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  z-index: 1050;
+  padding: 1.5rem;
+  border-radius: 15px;
+  border: 1px solid  #796204;
+  box-shadow: 0 20px 40px #796204;
+  background: white;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInDropdown 0.3s ease forwards;
+}
+
+@keyframes fadeInDropdown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Layout inside dropdown */
+.dropdown-columns {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  height: 100%;
+}
+
+/* ===== LEFT CATEGORY SECTION ===== */
+.category-section {
+  width: 200px;
+  padding: 0.5rem 0;
+ 
+}
+
+.category-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom:.2rem;
+  padding-bottom: 0.5rem;
+
+}
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.category-list li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #4a5568;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+}
+
+.category-list li:hover {
+  background: rgba(0, 139, 139, 0.08);
+  color:#98c5fe;
+  transform: translateX(3px);
+}
+
+.category-active {
+background: linear-gradient(135deg, #d4b849, #796204) !important;
+  color: white !important;
+  transform: translateX(3px);
+  box-shadow: 0 4px 12px rgba(0, 139, 139, 0.3);
+}
+
+/* ===== RIGHT PRODUCT SHOWCASE ===== */
+.product-showcase {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-header {
+  padding-bottom: 0.5rem;
+}
+
+.product-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+  display: none;
+}
+
+.product-list {
+  flex: 1;
+}
+
+.product-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+ 
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid #796204;
+  background: white;
+  transition: all 0.3s ease;
+  color: #2d3748;
+
+}
+
+.product-item:hover {
+  background: rgba(0, 139, 139, 0.05);
+  border-color:#98c5fe;
+  transform: translateX(5px);
+  text-decoration: none;
+  color: #2d3748;
+}
+
+.product-name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #2d3748;
+}
+
+.product-price {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color:#98c5fe;
+  font-size: 0.9rem;
+}
+
+.view-all {
+  text-align: center;
+  
+
+}
+
+.view-all-link {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color:#796204;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.view-all-link:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 991px) {
+  .dropdown-menu-fullscreen {
+    width: 600px;
+    left: -200px;
+    padding: 1rem;
+  }
+ 
+  .category-section {
+    width: 180px;
+  }
+  
+  .product-item {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .dropdown-menu-fullscreen {
+    width: 500px;
+    left: -150px;
+  }
+  
+  .category-section {
+    width: 160px;
+  }
+  
+  .product-name {
+    font-size: 0.9rem;
+  }
+  
+  .product-price {
+    font-size: 0.85rem;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+ .navbar-brand img {
+    height: 130px !important;
+    margin-left: -30px;
+    margin-top: -55px !important;
+    
+  }
+  .navbar1{
+  height: 124px !important;
+  background-color: #98c5fe !important;
+}
+.custom-toggle {
+    margin-left:500px !important;
+    margin-top: -40px !important;
+  }
+
+}
+.category-link{
+  list-style: none !important;
+  text-decoration: none !important;
+  color: #2d3748;
+}

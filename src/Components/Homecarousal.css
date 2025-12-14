@@ -1,0 +1,190 @@
+:root {
+  --blue-mask: #007c91;
+  --orange-cream: #e57d3a;
+  --navy-whitening: #1c3d72;
+  --foam-blue: #1a6b8a;
+  --bbcream-purple: #6a5acd;
+  --toner-pink: #d47fa6;
+  --text-light: #ffffff;
+}
+
+/* === Slide Backgrounds === */
+.slide-mask, .slide-cream, .slide-whitening, .slide-foam, .slide-bbcream, .slide-toner {
+  padding: 60px 0;
+  min-height: 500px;
+}
+.slide-mask { background: linear-gradient(135deg, var(--blue-mask), var(--blue-mask)); }
+.slide-cream { background: linear-gradient(135deg, var(--orange-cream), var(--orange-cream)); }
+.slide-whitening { background: linear-gradient(135deg, var(--navy-whitening), var(--navy-whitening)); }
+.slide-foam { background: linear-gradient(135deg, var(--foam-blue), var(--foam-blue)); }
+.slide-bbcream { background: linear-gradient(135deg, var(--bbcream-purple), var(--bbcream-purple)); }
+.slide-toner { background: linear-gradient(135deg, var(--toner-pink), var(--toner-pink)); }
+
+/* === Text Section === */
+.text-section {
+  padding: 0 40px;
+  margin-top: -100px;
+}
+
+.image-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -70px;
+  position: relative;
+}
+
+/* === Spotlight Container === */
+.spotlight-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* === Big Spotlight === */
+.big-spotlight {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(40px);
+  opacity: 0.8;
+  z-index: 1;
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+/* === Floating Image === */
+.carousel-image {
+  animation: float 4s ease-in-out infinite;
+  max-width: 320px;
+  height: auto;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.4));
+}
+
+/* === Animations === */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.15);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* === Text === */
+.carousel-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-light);
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.25);
+}
+
+.carousel-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* === Button === */
+.product-btn1 {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  padding: 12px 35px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none !important;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.product-btn1:hover {
+  background-color: #333;
+  transform: translateY(-3px);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .carousel-heading { 
+    font-size: 2rem; 
+    text-align: center; 
+    margin-top: 20px;
+  }
+  
+  .carousel-text { 
+    text-align: center; 
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+  
+  .product-btn1 { 
+    display: block; 
+    margin: 0 auto; 
+  
+  }
+  
+  .carousel-image { 
+    max-width: 220px; 
+    margin-top: 20px;
+  }
+  
+  .big-spotlight { 
+    width: 280px; 
+    height: 280px; 
+  }
+  
+  .text-section {
+    padding: 0 20px;
+    margin-top: 0;
+  }
+  
+  .image-section {
+    margin-top: 0;
+    padding: 20px 0;
+  }
+  
+  /* Remove any negative margins for mobile */
+  .slide-mask, .slide-cream, .slide-whitening, .slide-foam, .slide-bbcream, .slide-toner {
+    padding: 40px 0;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-heading { 
+    font-size: 1.8rem; 
+  }
+  
+  .carousel-text { 
+    font-size: 0.95rem;
+  }
+  
+  .carousel-image { 
+    max-width: 200px; 
+  }
+  
+  .big-spotlight { 
+    width: 250px; 
+    height: 250px; 
+  }
+  
+  .product-btn1 {
+    padding: 10px 30px;
+    font-size: 0.9rem;
+  }
+}

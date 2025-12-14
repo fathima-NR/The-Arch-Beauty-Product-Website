@@ -1,0 +1,415 @@
+/* ==========================
+   ARCH ABOUT SECTION - UNIQUE CLASS NAMES
+========================== */
+.arch-about-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 50%, #fffaf5 100%);
+  position: relative;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Decorative line */
+.arch-about-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent,#98c5fe, transparent);
+}
+
+/* ===== IMAGE SECTION ===== */
+.arch-about-image-container {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  transform: rotate(-2deg);
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.arch-about-main-image {
+  width: 100%;
+  height: auto;
+  max-height: 550px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+  display: block;
+}
+
+.arch-about-image-container:hover .arch-about-main-image {
+  transform: scale(1.05);
+}
+
+.arch-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(0, 139, 139, 0.1), rgba(255, 255, 255, 0.1));
+  pointer-events: none;
+}
+
+/* Floating Stats */
+.arch-floating-stat {
+  position: absolute;
+  background: white;
+  padding: 18px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  animation: arch-float 3s ease-in-out infinite;
+  z-index: 2;
+  max-width: 180px;
+}
+
+.arch-stat-1 {
+  top: 40px;
+  left: -10px;
+}
+
+.arch-stat-2 {
+  bottom: 40px;
+  right: -10px;
+}
+
+.arch-stat-icon {
+  font-size: 1.8rem;
+  color:#796204 !important;
+}
+
+.arch-stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.arch-stat-number {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2d3748;
+  font-family: 'Playfair Display', serif;
+}
+
+.arch-stat-text {
+  font-size: 0.85rem;
+  color: #718096;
+  font-weight: 500;
+}
+
+@keyframes arch-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* ===== CONTENT SECTION ===== */
+.arch-about-content {
+  padding-left: 50px;
+}
+
+.arch-about-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color:#796204;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.arch-about-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #2d3748;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+}
+
+.arch-highlight {
+  background: linear-gradient(135deg, #d4b849, #796204) ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  z-index: 500 !important;
+}
+
+.arch-about-description {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  text-align: center;
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "poppins";
+}
+
+/* ===== FEATURES ===== */
+.arch-about-features {
+  margin-bottom: 40px;
+}
+
+.arch-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.arch-feature-item:hover {
+  transform: translateX(8px);
+}
+
+.arch-feature-icon {
+  width: 48px;
+  height: 48px;
+  background:linear-gradient(135deg, #d4b849, #796204)!important;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.arch-feature-text h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 5px;
+}
+
+.arch-feature-text p {
+  font-size: 0.95rem;
+  color: #718096;
+  margin: 0;
+}
+
+/* ===== BUTTONS ===== */
+.arch-about-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.arch-btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
+  font-family: 'Poppins', sans-serif;
+  display: inline-block;
+  text-align: center;
+}
+
+.arch-btn-primary {
+background: linear-gradient(135deg, #d4b849, #796204);
+  color: white;
+}
+
+.arch-btn-primary:hover {
+  background: #000;
+  color: white;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.arch-btn-outline {
+  border: 2px solid #98c5fe;
+  color:#98c5fe;
+  background: transparent;
+}
+
+.arch-btn-outline:hover {
+  background:#98c5fe;
+  color: white;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 139, 139, 0.15);
+}
+
+/* ===== RESPONSIVE FIXES ===== */
+@media (max-width: 1200px) {
+  .arch-about-content {
+    padding-left: 30px;
+  }
+}
+
+@media (max-width: 992px) {
+  .arch-about-content {
+    padding-left: 0;
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .arch-about-title {
+    font-size: 2.2rem;
+  }
+
+  .arch-floating-stat {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    display: inline-flex;
+    margin: 15px auto;
+    animation: none;
+    max-width: 200px;
+  }
+
+  .arch-stat-1, .arch-stat-2 {
+    margin: 10px auto;
+    position: static;
+  }
+
+  .arch-about-image-container {
+    transform: none;
+    margin: 0 auto;
+    width: 90%;
+  }
+
+  .arch-about-main-image {
+    max-height: 400px;
+    width: 100%;
+  }
+
+  .arch-about-description {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .arch-about-section {
+    padding: 60px 15px;
+    overflow-x: hidden;
+  }
+
+  .arch-about-title {
+    font-size: 2rem;
+    padding: 0 10px;
+  }
+
+  .arch-about-description {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .arch-floating-stat {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .arch-about-actions {
+    flex-direction: column;
+    padding: 0 15px;
+  }
+
+  .arch-btn {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .arch-about-main-image {
+    max-height: 350px;
+    width: 100%;
+  }
+
+  .arch-about-image-container {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .arch-about-features {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .arch-about-section {
+    padding: 50px 10px;
+  }
+
+  .arch-about-title {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .arch-feature-item {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .arch-feature-icon {
+    margin: 0 auto 10px;
+  }
+
+  .arch-about-main-image {
+    max-height: 300px;
+  }
+
+  .arch-floating-stat {
+    padding: 15px;
+    max-width: 200px;
+  }
+
+  .arch-stat-icon {
+    font-size: 1.5rem;
+  }
+
+  .arch-stat-number {
+    font-size: 1.2rem;
+  }
+
+  .arch-about-content {
+    padding: 0 5px;
+  }
+
+  .arch-about-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .arch-about-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 400px) {
+  .arch-about-title {
+    font-size: 1.6rem;
+  }
+  
+  .arch-about-main-image {
+    max-height: 250px;
+  }
+  
+  .arch-floating-stat {
+    max-width: 180px;
+    padding: 12px;
+  }
+  
+  .arch-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}

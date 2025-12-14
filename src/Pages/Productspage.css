@@ -1,0 +1,823 @@
+/* ==========================
+   PRODUCTS PAGE STYLES
+   Arch Beauty Cooperative
+========================== */
+
+.beauty-products {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 50%, #fffaf5 100%);
+  min-height: 100vh;
+}
+
+/* === Hero Section === */
+.products-hero-section {
+  padding: 80px 0 40px;
+  background: linear-gradient(135deg, #d4b849, #796204);
+  position: relative;
+}
+
+.products-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.products-hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #ffffff, #e0f7fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.products-hero-text {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === Features Section === */
+.features-section {
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.feature-card {
+  padding: 30px 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  border-top: 3px solid #796204;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.feature-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #d4b849, #796204);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.8rem;
+  margin: 0 auto 20px;
+}
+
+.feature-card h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.feature-card p {
+  color: #718096;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+}
+
+/* === Products Main Section === */
+.products-main-section {
+  background: transparent;
+}
+
+/* Sidebar */
+.products-sidebar {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #d4b849, #796204);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #796204;
+  padding-bottom: 10px;
+}
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f1f1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-item:hover {
+  color: #796204 !important;
+  padding-left: 5px;
+}
+
+.category-item:last-child {
+  border-bottom: none;
+}
+
+.category-name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.category-count {
+  font-family: 'Poppins', sans-serif;
+  color: #718096;
+  font-size: 0.85rem;
+}
+
+/* Price Filter */
+.price-filter {
+  padding-top: 20px;
+  border-top: 1px solid #f1f1f1;
+}
+
+.filter-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+}
+
+.price-separator {
+  color: #718096;
+  font-weight: 600;
+}
+
+/* Benefits Card */
+.benefits-card {
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #98c5fe;
+}
+
+.benefits-card h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.benefits-list li {
+  font-family: 'Poppins', sans-serif;
+  color: #4a5568;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+/* Products Header */
+.products-header {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+}
+
+.sort-select {
+  padding: 8px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  background: white;
+}
+
+/* Product Cards */
+.product-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.product-image-container {
+  position: relative;
+  overflow: hidden;
+  background: #f8fafc;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.product-image {
+  height: 300px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-badges {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.badge-new, .badge-bestseller {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.badge-bestseller {
+  background: linear-gradient(135deg, #d4b849, #796204) !important;
+  color: white;
+}
+
+.product-actions {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.action-btn {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #718096;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.action-btn:hover {
+  background: linear-gradient(135deg, #d4b849, #796204) !important;
+  color: white;
+  transform: scale(1.1);
+}
+
+.product-card-body {
+  padding: 25px;
+}
+
+.product-category {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  color: #796204;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.product-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2d3748;
+  line-height: 1.3;
+}
+
+.product-description {
+  font-family: 'Poppins', sans-serif;
+  color: #718096;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.product-features {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.feature-tag {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+}
+
+.product-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.star {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.star.filled {
+  color: #fbbf24;
+}
+
+.rating-value {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  color: #4a5568;
+  margin-left: 5px;
+}
+
+.reviews-count {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.current-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #796204;
+}
+
+.original-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #718096;
+  text-decoration: line-through;
+}
+
+.product-actions-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-to-cart-btn {
+  background: linear-gradient(135deg, #98c5fe, #006666);
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.view-details-btn {
+  color: #796204;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.view-details-btn:hover {
+  color: #000000;
+}
+
+/* Pagination */
+.pagination {
+  gap: 5px;
+}
+
+.page-link {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  color: #4a5568;
+  font-family: 'Poppins', sans-serif;
+}
+
+.page-item.active .page-link {
+  background: #98c5fe;
+  border-color: #98c5fe;
+}
+
+.page-link:hover {
+  background: #f1f5f9;
+  color: #98c5fe;
+}
+
+/* === CTA Section === */
+.products-cta-section {
+  background: linear-gradient(135deg, #d4b849, #796204);
+  color: white;
+}
+
+.cta-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.cta-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-btn {
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.whatsapp-cta {
+  background: #25D366;
+  color: white;
+}
+
+.outline-cta {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+.whatsapp-cta:hover {
+  background: #98c5fe !important;
+}
+
+.outline-cta:hover {
+  background: white;
+  color: #98c5fe;
+}
+
+/* === Category Radio Button Styles === */
+
+.category-checkbox .form-check-input:checked {
+  background-color: #98c5fe;
+  border-color: #98c5fe;
+  box-shadow: 0 0 0 2px rgba(0, 139, 139, 0.2);
+}
+
+.category-checkbox .form-check-input:checked::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: white;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.category-checkbox .form-check-input:focus {
+  box-shadow: 0 0 0 3px rgba(0, 139, 139, 0.2);
+  border-color: #98c5fe;
+}
+
+.checkbox-label {
+  margin-bottom: 10px;
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer;
+}
+
+.checkbox-label:hover {
+  color: #98c5fe;
+}
+
+.category-name {
+  font-weight: 500;
+  color: #4a5568;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+  margin-left: 8px;
+}
+
+.category-checkbox .form-check-input:checked + .checkbox-label .category-name {
+  color: #98c5fe;
+  font-weight: 600;
+}
+
+/* Active state for selected category */
+.category-checkbox-item.active {
+  background: rgba(0, 139, 139, 0.08);
+  border-left: 3px solid #98c5fe;
+}
+
+.category-checkbox-item.active .checkbox-label {
+  padding-left: 20px;
+}
+
+/* Enhanced hover effects for category items */
+.category-checkbox-item:hover .checkbox-label {
+  color: #98c5fe;
+  transform: translateX(3px);
+}
+
+.category-checkbox-item:hover .category-name {
+  color: #98c5fe;
+  font-weight: 600;
+}
+
+/* Focus states for accessibility */
+.category-checkbox .form-check-input:focus {
+  outline: none;
+}
+
+/* Smooth transitions */
+.category-checkbox-item,
+.checkbox-label,
+.category-checkbox .form-check-input {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Fix for mobile view radio button alignment */
+.category-checkbox-item .form-check {
+  display: flex !important;
+  align-items: center !important;
+  margin-bottom: 0 !important;
+  padding-left: 0 !important;
+}
+
+.category-checkbox-item .form-check-input {
+  margin-top: 0 !important;
+  margin-right: 8px !important;
+  flex-shrink: 0;
+}
+
+.category-checkbox-item .form-check-label {
+  display: flex !important;
+  align-items: center !important;
+  margin-bottom: 0 !important;
+  padding-left: 0 !important;
+  width: 100%;
+}
+
+/* Products Count */
+.products-count {
+  padding: 15px 0;
+}
+
+.count-text {
+  font-family: 'Poppins', sans-serif;
+  color: #4a5568;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.filter-indicator {
+  color: #98c5fe;
+  font-weight: 600;
+}
+
+/* No Products Message */
+.no-products {
+  padding: 60px 20px;
+}
+
+.no-products h5 {
+  font-family: 'Playfair Display', serif;
+  color: #2d3748;
+  margin-bottom: 10px;
+}
+
+.no-products p {
+  font-family: 'Poppins', sans-serif;
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+/* Clickable Card */
+.clickable-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-5px);
+}
+
+/* === Responsive Design === */
+@media (max-width: 992px) {
+  .products-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+  }
+  
+  .products-sidebar {
+    position: static;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-hero-section {
+    padding: 60px 0 30px;
+  }
+  
+  .products-hero-title {
+    font-size: 2rem;
+  }
+  
+  .products-hero-text {
+    font-size: 1rem;
+  }
+  
+  .feature-card {
+    padding: 20px 15px;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .cta-btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+
+  /* Mobile-specific fixes for radio buttons */
+  .category-checkbox-item {
+    padding: 8px 0;
+  }
+  
+  .category-checkbox-item .form-check {
+    display: flex !important;
+    align-items: center !important;
+    width: 100%;
+  }
+  
+  .category-checkbox-item .form-check-input {
+    margin-top: 0 !important;
+    margin-right: 12px !important;
+    width: 18px !important;
+    height: 18px !important;
+  }
+  
+  .category-checkbox-item .form-check-label {
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  .category-name {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .checkbox-label {
+    margin-bottom: 0 !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .products-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .section-title {
+    font-size: 1.4rem;
+  }
+  
+  .products-header {
+    padding: 15px 20px;
+  }
+  
+  .product-card-body {
+    padding: 20px;
+  }
+  
+  .cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .cta-text {
+    font-size: 1rem;
+  }
+
+  /* Extra small devices */
+  .category-checkbox-item .form-check-input {
+    margin-right: 10px !important;
+  }
+  
+  .category-name {
+    font-size: 0.95rem;
+  }
+}
